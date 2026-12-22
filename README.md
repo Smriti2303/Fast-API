@@ -40,3 +40,12 @@ python -m pytest -q
 
 Swagger UI: http://127.0.0.1:8000/docs. Data is in memory and resets on restart.
 
+
+
+## Interactive acceptance walkthrough
+
+[Open the live workbench](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=fastapi) · [Run the portfolio's live QA checks](https://smriti2303.github.io/smriti-portfolio/qa/index.html)
+
+Create sample resources, send partial PATCH updates, validate positive integer IDs, and examine response codes and bodies.
+
+The browser workbench uses synthetic data and simulates the listed workflows; it does not connect to production services or perform real transactions. Run `node --test workbench/test.cjs` to verify the shared local data-processing engine.
